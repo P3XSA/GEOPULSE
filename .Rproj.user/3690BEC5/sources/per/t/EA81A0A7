@@ -1,0 +1,26 @@
+{
+    "id": "EA81A0A7",
+    "path": "~/GEOPULSE/scripts/03_feature_engineering.R",
+    "project_path": "scripts/03_feature_engineering.R",
+    "type": "r_source",
+    "hash": "407920472",
+    "contents": "",
+    "dirty": false,
+    "created": 1797056702496.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "448,12",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1797078241,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1797078241244,
+    "read_only": false,
+    "read_only_alternatives": []
+}

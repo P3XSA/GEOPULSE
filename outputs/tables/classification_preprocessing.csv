@@ -1,0 +1,11 @@
+Feature,Training_Median,Training_Missing
+us_alignment,0.147757255936675,16
+china_alignment,0.832923832923833,1005
+russia_alignment,0.697641172265904,1012
+recent_us_alignment,0.184738955823293,16
+diplomatic_shift,0.0140859446769419,127
+abstention_rate,0.0848806366047745,16
+non_participation_rate,0.0276073619631902,16
+topic_alignment,0.171875,60
+history_count,1113,0
+topic_history_count,211,0

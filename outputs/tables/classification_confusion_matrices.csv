@@ -1,0 +1,21 @@
+Model,Actual,Predicted,Count
+Majority class,Not aligned,Not aligned,41031
+Majority class,Not aligned,Aligned,0
+Majority class,Aligned,Not aligned,8761
+Majority class,Aligned,Aligned,0
+Historical alignment,Not aligned,Not aligned,11702
+Historical alignment,Not aligned,Aligned,29329
+Historical alignment,Aligned,Not aligned,1464
+Historical alignment,Aligned,Aligned,7297
+Logistic regression,Not aligned,Not aligned,11637
+Logistic regression,Not aligned,Aligned,29394
+Logistic regression,Aligned,Not aligned,830
+Logistic regression,Aligned,Aligned,7931
+Decision tree,Not aligned,Not aligned,0
+Decision tree,Not aligned,Aligned,41031
+Decision tree,Aligned,Not aligned,0
+Decision tree,Aligned,Aligned,8761
+Random forest,Not aligned,Not aligned,13438
+Random forest,Not aligned,Aligned,27593
+Random forest,Aligned,Not aligned,1264
+Random forest,Aligned,Aligned,7497

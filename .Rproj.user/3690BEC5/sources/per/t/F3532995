@@ -1,0 +1,26 @@
+{
+    "id": "F3532995",
+    "path": "~/GEOPULSE/scripts/06_classification.R",
+    "project_path": "scripts/06_classification.R",
+    "type": "r_source",
+    "hash": "426366647",
+    "contents": "",
+    "dirty": false,
+    "created": 1797077296816.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "46,56",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1797086384,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1797086384866,
+    "read_only": false,
+    "read_only_alternatives": []
+}

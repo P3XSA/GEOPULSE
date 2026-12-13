@@ -1,0 +1,4 @@
+Split,Period,Observations
+Training,2010-2021,176786
+Validation,2022-2023,30754
+Test (reserved),2024-2025,49792

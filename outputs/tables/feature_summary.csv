@@ -1,0 +1,12 @@
+Feature,Missing_Count,Missing_Percentage
+topic,0,0
+us_alignment,16,0.01
+china_alignment,1465,0.57
+russia_alignment,1475,0.57
+recent_us_alignment,16,0.01
+abstention_rate,16,0.01
+non_participation_rate,16,0.01
+topic_alignment,60,0.02
+diplomatic_shift,127,0.05
+history_count,0,0
+topic_history_count,0,0

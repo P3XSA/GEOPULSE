@@ -1,0 +1,11 @@
+Metric,value
+Original Observations,954382
+Cleaned Observations,954382
+Duplicate Rows Removed,0
+Invalid Important Records,0
+Duplicate Country-resolution Pairs,0
+Original Variables,20
+Cleaned Variables,25
+Missing Subjects,234818
+Missing Agenda Titles,12249
+Missing Sessions,386

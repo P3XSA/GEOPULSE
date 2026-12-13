@@ -1,0 +1,13 @@
+Metric,Value
+Selected K,3
+K-means silhouette,0.337895207313881
+Ward silhouette,0.337075515844207
+K-means vs Ward ARI,0.977286272376595
+Bootstrap mean ARI,0.736749311785404
+Bootstrap median ARI,0.59956921244861
+Bootstrap min ARI,0.506549953915346
+Participation sensitivity ARI,0.561372086813693
+Countries,173
+Common resolutions,1032
+One-hot features,4128
+PCA first two variance percent,41.2794433139563
